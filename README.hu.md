@@ -4,6 +4,9 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/adkulik)
 
+> [!IMPORTANT]
+> **Ezt a sablont a [Weather Station Uploader integráció](https://github.com/adkulik/ha-weather-station-uploader) váltja le.** Az utód rendes Home Assistant integráció: a HACS-ból telepíthető, `configuration.yaml` nélkül, és már 12 oldalra tölt fel. A sablon egyelőre működik, de új funkciót már csak az integráció kap. Az átállás leírása (angolul): [Migrating from the blueprint](https://github.com/adkulik/ha-weather-station-uploader#-migrating-from-the-blueprint).
+
 Ezzel a Home Assistant sablon-automatizmussal (angolul: Blueprint) egy grafikus felületen keresztül kötheted be az okosotthonod meteorológiai szenzorait egyszerre több időjárási hálózatba:
 
 * **[Időkép](https://www.idokep.hu)** (Normál és Pro fiók, Időkép vagy Weather Underground formátumban)
@@ -149,6 +152,10 @@ Rendszeres támogatásra a [GitHub Sponsors](https://github.com/sponsors/adkulik
 ---
 
 ## 📋 Változásnapló
+
+### 3.2 (2026-11-29)
+
+* A sablon leírásának tetején (és a 2.x Időkép Feltöltőén is, 2.9-ként) jelzi, hogy a [Weather Station Uploader integráció](https://github.com/adkulik/ha-weather-station-uploader) váltja le, linkkel. Más nem változott.
 
 ### 3.1 (2026-11-21)
 

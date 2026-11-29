@@ -4,6 +4,9 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/adkulik)
 
+> [!IMPORTANT]
+> **This blueprint is being replaced by the [Weather Station Uploader integration](https://github.com/adkulik/ha-weather-station-uploader).** It is a real Home Assistant integration: installable from HACS, no `configuration.yaml` needed, and it already uploads to 12 sites. The blueprint keeps working for now, but new features only go into the integration. See [Migrating from the blueprint](https://github.com/adkulik/ha-weather-station-uploader#-migrating-from-the-blueprint).
+
 This Home Assistant blueprint sends your weather sensors to several weather networks at once, configured entirely from the UI:
 
 * **[Időkép](https://www.idokep.hu)** (Hungary's largest weather network; Normál and Pro accounts, native or Weather Underground format)
@@ -140,6 +143,10 @@ Recurring support is available through [GitHub Sponsors](https://github.com/spon
 ## 📋 Changelog
 
 The full changelog, including the 1.x–2.x Időkép uploader history, is in the [Hungarian README](README.hu.md#-változásnapló).
+
+### 3.2 (2026-11-29)
+
+* The blueprint's description (and the 2.x Időkép uploader's, as 2.9) now says it is being replaced by the [Weather Station Uploader integration](https://github.com/adkulik/ha-weather-station-uploader), with a link. No other change.
 
 ### 3.1 (2026-11-21)
 

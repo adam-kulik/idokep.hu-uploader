@@ -1,6 +1,13 @@
 blueprint:
   name: Időjárás-állomás Feltöltő (Időkép, Metnet, MET-ÉSZ, Wunderground)
   description: >-
+    **⚠️ Ezt a sablont a [Weather Station Uploader integráció](https://github.com/adkulik/ha-weather-station-uploader)
+    váltja le.** Az utód rendes Home Assistant integráció: a HACS-ból
+    telepíthető, `configuration.yaml` nélkül, és már 12 oldalra tölt fel. Ez a
+    sablon egyelőre működik, de új funkciót már csak az integráció kap. Az
+    átállás leírása: [Migrating from the blueprint](https://github.com/adkulik/ha-weather-station-uploader#-migrating-from-the-blueprint).
+
+
     Beküldi az okosotthon meteorológiai adatait egyszerre több időjárási
     hálózatba: **Időkép**, **Metnet**, **MET-ÉSZ** (HungaroMet) és **Weather
     Underground**. Minden
@@ -89,7 +96,7 @@ blueprint:
     ---
 
 
-    **Verzió:** 3.1 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
+    **Verzió:** 3.2 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
   domain: automation
   source_url: https://raw.githubusercontent.com/adkulik/ha-weather-uploader/refs/heads/main/weather-uploader.yaml
   homeassistant:

@@ -1,15 +1,15 @@
 blueprint:
   name: Időkép Automata Feltöltő (Univerzális)
   description: >-
+    **⚠️ Ezt a sablont a [Weather Station Uploader integráció](https://github.com/adkulik/ha-weather-station-uploader)
+    váltja le.** Az utód rendes Home Assistant integráció: a HACS-ból
+    telepíthető, `configuration.yaml` nélkül, és már 12 oldalra tölt fel. Ez a
+    sablon egyelőre működik, de új funkciót már csak az integráció kap. Az
+    átállás leírása: [Migrating from the blueprint](https://github.com/adkulik/ha-weather-station-uploader#-migrating-from-the-blueprint).
+
+
     Beküldi az okosotthon meteorológiai adatait az Időkép állomásodhoz, a Home
     Assistant beépített `rest_command` integrációjával.
-
-
-    **Új: 3.0 – Időjárás-állomás Feltöltő.** Megjelent az utód, amely
-    egyszerre tölt fel az Időképre, a Metnetre és a Weather Undergroundra:
-    [ha-weather-uploader](https://github.com/adkulik/ha-weather-uploader).
-    Ez a 2.x sablon továbbra is működik, de új funkciót már csak a 3.x kap.
-    Az átállás leírását a README-ben találod.
 
 
     **Előfeltétel:** a `rest_command.idokep_get` parancsnak léteznie kell a
@@ -121,7 +121,7 @@ blueprint:
     ---
 
 
-    **Verzió:** 2.8 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
+    **Verzió:** 2.9 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
   domain: automation
   source_url: https://raw.githubusercontent.com/adkulik/ha-weather-uploader/refs/heads/main/idokep.hu-uploader.yaml
   homeassistant:
