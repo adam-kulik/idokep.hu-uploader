@@ -121,7 +121,7 @@ blueprint:
     ---
 
 
-    **Verzió:** 2.9 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
+    **Verzió:** 2.10 · [Forráskód és változásnapló](https://github.com/adkulik/ha-weather-uploader)
   domain: automation
   source_url: https://raw.githubusercontent.com/adkulik/ha-weather-uploader/refs/heads/main/idokep.hu-uploader.yaml
   homeassistant:
@@ -423,8 +423,8 @@ actions:
           {{ '%.2f' | format(ertek | float(0)) | replace('.', ',') }}
         {%- endmacro -%}
 
-        {#- Fióktípus: Pro -> pro.idokep.hu, minden más (alapértelmezés: Normál) -> idokep.hu -#}
-        {%- set alap = 'https://pro.idokep.hu' if (fioktipus | string | lower) == 'pro' else 'https://idokep.hu' -%}
+        {#- Fióktípus: Pro -> pro.idokep.hu, minden más (alapértelmezés: Normál) -> automata.idokep.hu -#}
+        {%- set alap = 'https://pro.idokep.hu' if (fioktipus | string | lower) == 'pro' else 'https://automata.idokep.hu' -%}
 
         {%- set ns = namespace(url =
           alap ~ '/sendws.php'

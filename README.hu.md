@@ -153,6 +153,10 @@ Rendszeres támogatásra a [GitHub Sponsors](https://github.com/sponsors/adkulik
 
 ## 📋 Változásnapló
 
+### 3.3 (2026-12-02)
+
+* Normál Időkép fióknál (Időkép formátum) a feltöltés az Időkép új címére megy: `automata.idokep.hu/sendws.php`. A régi `idokep.hu` cím már nem fogadja az adatot. A 2.x Időkép Feltöltő ugyanezt a javítást kapta 2.10-ként. A javításhoz importáld újra a sablont.
+
 ### 3.2 (2026-11-29)
 
 * A sablon leírásának tetején (és a 2.x Időkép Feltöltőén is, 2.9-ként) jelzi, hogy a [Weather Station Uploader integráció](https://github.com/adkulik/ha-weather-station-uploader) váltja le, linkkel. Más nem változott.

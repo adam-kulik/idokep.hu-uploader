@@ -144,6 +144,10 @@ Recurring support is available through [GitHub Sponsors](https://github.com/spon
 
 The full changelog, including the 1.x–2.x Időkép uploader history, is in the [Hungarian README](README.hu.md#-változásnapló).
 
+### 3.3 (2026-12-02)
+
+* Időkép Normal accounts (Időkép format) upload to Időkép's new address, `automata.idokep.hu/sendws.php`; the old `idokep.hu` address no longer accepts the data. The 2.x Időkép uploader got the same fix as 2.10. Re-import the blueprint to get it.
+
 ### 3.2 (2026-11-29)
 
 * The blueprint's description (and the 2.x Időkép uploader's, as 2.9) now says it is being replaced by the [Weather Station Uploader integration](https://github.com/adkulik/ha-weather-station-uploader), with a link. No other change.
